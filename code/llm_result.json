@@ -1,0 +1,20 @@
+{
+    "method": "LLM Chat",
+    "time_limit": 600,
+    "prior_elapsed_seconds": 36.0,
+    "verification_seconds": 0.13254970000000021,
+    "elapsed_seconds": 36.1325497,
+    "valid_inputs_tested": 1,
+    "violation_found": true,
+    "inputs": [
+        -0.0589,
+        0.2643,
+        0.614,
+        -0.0808,
+        0.0581,
+        -0.0602,
+        -0.0643,
+        0.0643
+    ],
+    "checker_output": "Output 0: 0.873830318\nOutput 1: 1.97765577\nOutput 2: 1.03272259\nOutput 3: -0.442037076\nVIOLATION\n"
+}

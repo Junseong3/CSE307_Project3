@@ -1,0 +1,4 @@
+#ifndef VERIFIER_FUNCTIONS_H
+#define VERIFIER_FUNCTIONS_H
+
+#endif

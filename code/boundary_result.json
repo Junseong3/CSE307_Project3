@@ -1,0 +1,18 @@
+{
+    "method": "AI-assisted Boundary Search",
+    "time_limit": 600,
+    "elapsed_seconds": 0.0911247,
+    "valid_inputs_tested": 1,
+    "violation_found": true,
+    "inputs": [
+        -0.058966294732262704,
+        0.1356072030399541,
+        0.4852362237308721,
+        -0.0808465498751104,
+        -0.07067394606800875,
+        -0.18889181992070875,
+        -0.0643927969600459,
+        -0.0643927969600459
+    ],
+    "checker_output": "Output 0: -1.34614897\nOutput 1: -0.452878773\nOutput 2: -1.23217499\nOutput 3: -2.35903144\nVIOLATION\n"
+}

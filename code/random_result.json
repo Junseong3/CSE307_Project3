@@ -1,0 +1,19 @@
+{
+    "method": "Random Sampling",
+    "seed": 42,
+    "time_limit": 600,
+    "elapsed_seconds": 0.1250597,
+    "valid_inputs_tested": 1,
+    "violation_found": true,
+    "inputs": [
+        0.023382665275558705,
+        0.1388282280056953,
+        0.5206560378424772,
+        -0.05210022239327217,
+        0.024172936653154717,
+        -0.10174267452752742,
+        0.050507078550193374,
+        -0.053196327765147086
+    ],
+    "checker_output": "Output 0: 0.0936460197\nOutput 1: 1.01727462\nOutput 2: 0.0732665509\nOutput 3: -1.01328349\nVIOLATION\n"
+}
